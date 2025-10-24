@@ -1,0 +1,117 @@
+.meal-selector-wrapper {
+  background: linear-gradient(135deg, #eef2f3, #d9e4f5); /* soft cool minimalist gradient */
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+.meal-title {
+  font-size: 24px;
+  font-weight: bold;
+  background-color: #12345b;
+  color: white;
+  padding: 10px 20px;
+  margin-bottom: 30px;
+  display: inline-block;
+  border-radius: 6px;
+}
+
+.people-input {
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.people-input input {
+  margin-left: 10px;
+  padding: 6px 10px;
+  font-size: 16px;
+  width: 180px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+}
+
+.meal-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.meal-card {
+  width: 220px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.meal-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.meal-price {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.meal-checkbox {
+  margin-bottom: 10px;
+}
+
+.meal-subtotal {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.meal-total-cost {
+  margin-top: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  background: #f0f0f0;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+.people-input-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.people-input-wrapper label {
+  font-weight: bold;
+}
+
+.page-center-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background: linear-gradient(135deg, #c2e9fb, #a1c4fd);
+}
+
+.max-button {
+  margin-left: 0.5rem;
+  padding: 0.3rem 0.7rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.max-button:hover {
+  background-color: #0056b3;
+}

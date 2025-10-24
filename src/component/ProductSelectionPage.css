@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #2a0d5a, #3a1c71, #5a2ca0);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* background shapes */
+body::before,
+body::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  z-index: 0;
+}
+
+body::before {
+  width: 400px;
+  height: 400px;
+  top: -100px;
+  left: -100px;
+}
+
+body::after {
+  width: 300px;
+  height: 300px;
+  bottom: -150px;
+  right: -150px;
+}
+
+/* diagonal overlay */
+.product-selection::before {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.05);
+  transform: rotate(-45deg);
+  top: 20%;
+  left: -150px;
+  z-index: 0;
+}
+
+/* make the section transparent */
+.product-selection {
+  position: relative;
+  background: transparent;
+  padding: 40px 20px;
+  color: white;
+  text-align: center;
+  z-index: 1;
+}
