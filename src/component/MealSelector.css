@@ -1,86 +1,47 @@
-.meal-selector-wrapper {
-  background: linear-gradient(135deg, #eef2f3, #d9e4f5); /* soft cool minimalist gradient */
-  padding: 30px;
-  text-align: center;
-  border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
-}
-
-.meal-title {
-  font-size: 24px;
-  font-weight: bold;
-  background-color: #12345b;
-  color: white;
-  padding: 10px 20px;
-  margin-bottom: 30px;
-  display: inline-block;
-  border-radius: 6px;
-}
-
-.people-input {
-  margin-bottom: 30px;
-  font-size: 18px;
-}
-
-.people-input input {
-  margin-left: 10px;
-  padding: 6px 10px;
-  font-size: 16px;
-  width: 180px;
-  border-radius: 6px;
-  border: 1px solid #aaa;
-}
-
-.meal-grid {
+/* === FULL SCREEN CENTERED LAYOUT === */
+.page-center-wrapper {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 25px;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #c2e9fb, #a1c4fd);
+  margin-top: 70px; /* adjust to navbar height */
+  padding: 20px 0 60px; /* 👈 extra bottom padding so button visible */
+  box-sizing: border-box;
 }
 
-.meal-card {
-  width: 220px;
-  padding: 20px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.9);
-  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+/* === MEAL SELECTOR STYLING === */
+.meal-selector-wrapper {
+  background: linear-gradient(135deg, #eef2f3, #d9e4f5);
+  padding: 30px 25px 50px; /* 👈 more bottom padding for button visibility */
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  width: 95%;
+  max-width: 1100px;
+  margin: 0 auto;
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
 }
 
-.meal-name {
-  font-size: 16px;
-  font-weight: 600;
-  margin-bottom: 5px;
-}
-
-.meal-price {
-  font-size: 14px;
-  color: #333;
-  margin-bottom: 10px;
-}
-
-.meal-checkbox {
-  margin-bottom: 10px;
-}
-
-.meal-subtotal {
+/* === HEADER === */
+.meal-title {
+  font-size: 26px;
   font-weight: bold;
-  margin-top: 5px;
-}
-
-.meal-total-cost {
-  margin-top: 25px;
-  font-size: 18px;
-  font-weight: bold;
-  background: #f0f0f0;
+  background-color: #12345b;
+  color: white;
+  padding: 10px 24px;
+  margin-bottom: 30px;
   display: inline-block;
-  padding: 10px 20px;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
+/* === INPUT SECTION === */
 .people-input-wrapper {
   display: flex;
   justify-content: center;
@@ -91,27 +52,85 @@
 
 .people-input-wrapper label {
   font-weight: bold;
+  font-size: 18px;
 }
 
-.page-center-wrapper {
+.people-input-wrapper input {
+  padding: 8px 12px;
+  font-size: 16px;
+  width: 180px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+}
+
+/* === MEAL CARDS === */
+.meal-grid {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  align-items: center;
-  min-height: 90vh;
-  background: linear-gradient(135deg, #c2e9fb, #a1c4fd);
+  gap: 15px; /* reduced gap between add-ons */
 }
 
-.max-button {
-  margin-left: 0.5rem;
-  padding: 0.3rem 0.7rem;
-  background-color: #007bff;
+.meal-card {
+  width: 220px;
+  padding: 18px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.meal-card:hover {
+  transform: translateY(-5px);
+}
+
+.meal-name {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.meal-price {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.meal-checkbox {
+  margin-bottom: 8px;
+}
+
+.meal-subtotal {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* === TOTAL COST === */
+.meal-total-cost {
+  margin-top: 30px;
+  font-size: 20px;
+  font-weight: bold;
+  background: #f0f0f0;
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 8px;
+}
+
+/* === BACK TO VENUE BUTTON === */
+.back-button {
+  margin-top: 45px; /* 👈 lowered slightly */
+  background-color: #12345b;
   color: white;
+  padding: 12px 28px;
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
+  font-size: 16px;
   cursor: pointer;
-  transition: background-color 0.2s;
+  transition: background-color 0.3s;
 }
 
-.max-button:hover {
-  background-color: #0056b3;
+.back-button:hover {
+  background-color: #0d2742;
 }

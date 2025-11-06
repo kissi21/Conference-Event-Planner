@@ -1,17 +1,48 @@
-.addon-selection-wrapper { 
-background: linear-gradient(135deg, #ffffff, #ffffff);
-  padding: 30px;
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f9fb;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  width: 100%;
+  background-color: #12345b;
+  color: white;
   text-align: center;
-  border-radius: 12px; 
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); 
+  padding: 12px 0;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.addon-selection-wrapper {
+  width: 100%;
+  background: linear-gradient(135deg, #ffffff, #f9f9f9);
+  padding: 100px 50px 120px;
+  text-align: center;
+  border-radius: 0; 
+  box-shadow: none;
+  margin: 0;
+  min-height: 100vh; 
+  box-sizing: border-box;
 }
 
 .addon-title {
-  font-size: 24px;
-  font-weight: bold;
+  font-size: 20px;
+  font-weight: 600;
   background-color: #12345b;
-  color: rgb(109, 82, 82);
-  padding: 10px 20px;
+  color: #ffffff;
+  padding: 8px 16px;
   margin-bottom: 30px;
   display: inline-block;
   border-radius: 6px;
@@ -22,6 +53,8 @@ background: linear-gradient(135deg, #ffffff, #ffffff);
   flex-wrap: wrap;
   justify-content: center;
   gap: 25px;
+  width: 100%;
+  max-width: 100%;
 }
 
 .addon-card {
@@ -29,11 +62,17 @@ background: linear-gradient(135deg, #ffffff, #ffffff);
   padding: 20px;
   border: 1px solid #ccc;
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.9); /* slightly transparent to blend with gradient */
-  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
   display: flex;
   flex-direction: column;
   align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.addon-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px rgba(0,0,0,0.15);
 }
 
 .addon-image {
@@ -45,45 +84,78 @@ background: linear-gradient(135deg, #ffffff, #ffffff);
 }
 
 .addon-name {
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 600;
-  margin-bottom: 5px;
+  margin-bottom: 4px;
 }
 
 .addon-price {
-  font-size: 14px;
+  font-size: 13px;
   color: #333;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .addon-controls {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .addon-controls button {
-  padding: 5px 10px;
+  padding: 4px 8px;
   background-color: teal;
   color: white;
   border: none;
   border-radius: 4px;
+  font-size: 13px;
   font-weight: bold;
   cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.addon-controls button:hover {
+  background-color: #006666;
 }
 
 .addon-controls span {
-  font-size: 16px;
-  width: 25px;
+  font-size: 14px;
+  width: 35px;
   text-align: center;
 }
 
 .addon-total-cost {
   margin-top: 25px;
-  font-size: 18px;
-  font-weight: bold;
+  font-size: 16px;
+  font-weight: 600;
   background: #f0f0f0;
   display: inline-block;
   padding: 10px 20px;
   border-radius: 6px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 12px 24px;
+  background-color: #12345b;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #0f2e4b;
+}
+
+.footer {
+  background-color: #12345b;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: auto;
+  width: 100%;
+  font-size: 14px;
 }
